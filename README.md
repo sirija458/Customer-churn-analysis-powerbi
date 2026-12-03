@@ -27,8 +27,7 @@ This project focuses on analyzing bank customer data to understand customer chur
 - Data Analysis
 
 ## Dashboard Preview
-![Customer Churn Dashboard]
-(churn%20analysis%20report.png)
+![Customer Churn Dashboard](churn%20analysis%20report.png)
 
 ## Project Objective
 The main objective of this project is to understand customer behavior, analyze churn patterns, and provide insights that can help improve customer retention strategies.
